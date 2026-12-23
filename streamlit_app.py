@@ -1,6 +1,6 @@
 """Streamlit Community Cloud entry point.
 
-A password screen comes first: set APP_PASSWORD in the app's secrets. Without it the app stays closed.
+A password screen comes first. Set APP_PASSWORD in the app's secrets; without it the default password below applies.
 Sign-in accounts and the local Ollama model are off on the hosted demo.
 """
 import hmac
@@ -14,11 +14,14 @@ os.environ.setdefault("ACCOUNTS", "off")
 os.environ.setdefault("OLLAMA", "off")
 
 
+DEFAULT_PASSWORD = "123456"  # used only when APP_PASSWORD is not set in the app secrets
+
+
 def _password():
     try:
-        return os.environ.get("APP_PASSWORD") or st.secrets.get("APP_PASSWORD")
+        return os.environ.get("APP_PASSWORD") or st.secrets.get("APP_PASSWORD") or DEFAULT_PASSWORD
     except Exception:
-        return os.environ.get("APP_PASSWORD")
+        return os.environ.get("APP_PASSWORD") or DEFAULT_PASSWORD
 
 
 def _gate():

@@ -26,4 +26,4 @@ MIMIC-IV demo citation: Johnson A, Bulgarelli L, Pollard T, Horng S, Celi LA, Ma
 
 ## Hosting on Streamlit Community Cloud
 
-Main file: `streamlit_app.py`. Python 3.12. The app opens behind a password: set `APP_PASSWORD` in the app secrets (without it the app stays closed).
+Main file: `streamlit_app.py`. Python 3.12. The app opens behind a password: set `APP_PASSWORD` in the app secrets (without it a default password applies).
