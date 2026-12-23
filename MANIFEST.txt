@@ -1,0 +1,23 @@
+Files in this Space (path, bytes, sha256 prefix). Data: MIMIC-IV demo 2.2 (open access, ODbL), built 2026-12-21, 89 training visits.
+.streamlit/config.toml  1103  375b39bcc40c2954
+code/accounts.py  7979  19c23144a6aa425e
+code/app.py  41295  014c80964378d55a
+code/evidence.py  2305  446c456409619180
+code/explain.py  4922  84d79ca6288a9647
+code/live.py  8316  cd49061bf3f56198
+code/search.py  13973  cd75a7a147d6e7b2
+code/shell.py  20808  9d875307dad894ba
+code/ui.css  19307  790cd7aacb8451e8
+data/processed/demo/evidence.json  2131676  07725bfa89e1609c
+data/processed/demo/live_model.npz  16753  dc1f1e182f2b9f8f
+data/processed/demo/vocab.json  118559  ee502e1f76024016
+Dockerfile  528  3511af08911e1ee6
+LICENSE  1072  be7675830416ec2a
+README.md  1938  1e723d2bf82a05bf
+requirements.txt  67  21793973a05c2738
+resources/brand/rxplain_dark.svg  593  ae02b4ddff036821
+resources/brand/rxplain_icon_dark.svg  414  723df1c241f54b0f
+resources/brand/rxplain_icon_light.svg  414  b450ba277fa76f27
+resources/brand/rxplain_light.svg  593  3afbe95a84850d23
+resources/who_eml/eml_by_atc3.json  143229  70a0460ba07ee114
+resources/who_eml/README.md  2046  7790b28b661f2341

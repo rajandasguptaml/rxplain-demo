@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" role="img" aria-label="Rxplain">
+  <rect x="4" y="4" width="32" height="32" rx="9" fill="#3E3FC2"/>
+  <path d="M13 28V12h6.2c3.4 0 5.4 1.8 5.4 4.6 0 2.1-1.2 3.6-3.1 4.2L26 28h-3.4l-3.9-6.8h-2.7V28H13zm3-9.4h3c1.7 0 2.6-.8 2.6-2.1s-.9-2.1-2.6-2.1h-3v4.2z" fill="#fff"/>
+  <circle cx="29.5" cy="26.5" r="2.2" fill="#B9BAFF"/>
+</svg>

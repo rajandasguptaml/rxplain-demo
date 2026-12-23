@@ -1,0 +1,7614 @@
+{
+ "source": "WHO Model List of Essential Medicines, 24th list (2025), electronic EML export",
+ "citation": "The selection and use of essential medicines, 2025: WHO Model List of Essential Medicines, 24th list. Geneva: World Health Organization; 2025. https://doi.org/10.2471/B09474. Licence: CC BY-NC-SA 3.0 IGO.",
+ "licence": "CC BY-NC-SA 3.0 IGO",
+ "retrieved": "2026-12-21",
+ "atc_note": "ATC codes as given in the WHO export; for medicines the export leaves blank, codes from the WHO Collaborating Centre for Drug Statistics Methodology, ATC/DDD Index (atcddd.fhi.no).",
+ "n_medicines": 618,
+ "classes": {
+  "A01A": [
+   {
+    "name": "chlortetracycline",
+    "atc": [
+     "A01AB21"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluoride",
+    "atc": [
+     "A01AA01",
+     "A01AA04"
+    ],
+    "sections": [
+     "Dental medicines and preparations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "metronidazole",
+    "atc": [
+     "A01AB17"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxytetracycline",
+    "atc": [
+     "A01AB25"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "A01AC04"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "A02B": [
+   {
+    "name": "omeprazole",
+    "atc": [
+     "A02BC01"
+    ],
+    "sections": [
+     "Antiulcer medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ranitidine",
+    "atc": [
+     "A02BA02"
+    ],
+    "sections": [
+     "Antiulcer medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A03A": [
+   {
+    "name": "glycopyrronium",
+    "atc": [
+     "A03AB02"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "A03B": [
+   {
+    "name": "atropine",
+    "atc": [
+     "A03BA01"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Diagnostic agents > Ophthalmic medicines",
+     "Ophthalmological preparations > Mydriatics",
+     "Preoperative medication and sedation for short-term procedures"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "homatropine",
+    "atc": [
+     "A03BB06"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hyoscine butylbromide",
+    "atc": [
+     "A03BB01"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A03F": [
+   {
+    "name": "metoclopramide",
+    "atc": [
+     "A03FA01"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A04A": [
+   {
+    "name": "aprepitant",
+    "atc": [
+     "A04AD12"
+    ],
+    "sections": [
+     "Antiemetic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dolasetron",
+    "atc": [
+     "A04AA04"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "granisetron",
+    "atc": [
+     "A04AA02"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hyoscine hydrobromide",
+    "atc": [
+     "A04AD01"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ondansetron",
+    "atc": [
+     "A04AA01"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "palonosetron",
+    "atc": [
+     "A04AA05"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tropisetron",
+    "atc": [
+     "A04AA03"
+    ],
+    "sections": [
+     "Antiemetic medicines",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "A06A": [
+   {
+    "name": "bisacodyl",
+    "atc": [
+     "A06AB02",
+     "A06AG02"
+    ],
+    "sections": [
+     "Laxatives"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "docusate sodium",
+    "atc": [
+     "A06AA02"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "glycerol",
+    "atc": [
+     "A06AG04",
+     "A06AX01"
+    ],
+    "sections": [
+     "Dermatological medicines > Moisturizers"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "lactulose",
+    "atc": [
+     "A06AD11"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "senna",
+    "atc": [
+     "A06AB06"
+    ],
+    "sections": [
+     "Laxatives",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A07A": [
+   {
+    "name": "kanamycin",
+    "atc": [
+     "A07AA08"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "nystatin",
+    "atc": [
+     "A07AA02"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "paromomycin",
+    "atc": [
+     "A07AA06"
+    ],
+    "sections": [
+     "Antileishmaniasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "vancomycin",
+    "atc": [
+     "A07AA09"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A07B": [
+   {
+    "name": "activated charcoal",
+    "atc": [
+     "A07BA01"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Non-specific"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A07C": [
+   {
+    "name": "oral rehydration salts",
+    "atc": [
+     "A07CA"
+    ],
+    "sections": [
+     "Oral rehydration",
+     "Solutions correcting water, electrolyte and acid-base disturbances > Oral"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oral rehydration salts - zinc sulfate",
+    "atc": [
+     "A07CA"
+    ],
+    "sections": [
+     "Medicines used in diarrhoea"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A07D": [
+   {
+    "name": "loperamide",
+    "atc": [
+     "A07DA03"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A07E": [
+   {
+    "name": "beclometasone",
+    "atc": [
+     "A07EA07"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hydrocortisone",
+    "atc": [
+     "A07EA02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Dermatological medicines > Anti-inflammatory and antipruritic medicines",
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mesalazine",
+    "atc": [
+     "A07EC02"
+    ],
+    "sections": [
+     "Anti-inflammatory medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "A07EA01"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisone",
+    "atc": [
+     "A07EA03"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "sulfasalazine",
+    "atc": [
+     "A07EC01"
+    ],
+    "sections": [
+     "Anti-inflammatory medicines",
+     "Disease-modifying anti-rheumatic drugs (DMARDs)"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A09A": [
+   {
+    "name": "pancreatic enzymes",
+    "atc": [
+     "A09AA02"
+    ],
+    "sections": [
+     "Gastrointestinal medicines",
+     "Medicines for cystic fibrosis"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A10A": [
+   {
+    "name": "insulin (analogue, long-acting)",
+    "atc": [
+     "A10AE04",
+     "A10AE05",
+     "A10AE06"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "insulin (analogue, rapid-acting)",
+    "atc": [
+     "A10AB04",
+     "A10AB05",
+     "A10AB06"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "insulin (human, intermediate-acting)",
+    "atc": [
+     "A10AC01"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "insulin (human, short-acting)",
+    "atc": [
+     "A10AC01"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "insulin aspart",
+    "atc": [
+     "A10AB05",
+     "A10AD05"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "insulin degludec",
+    "atc": [
+     "A10AE06"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "insulin detemir",
+    "atc": [
+     "A10AE05"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "insulin glargine",
+    "atc": [
+     "A10AE04"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "insulin glulisine",
+    "atc": [
+     "A10AB06"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "insulin lispro",
+    "atc": [
+     "A10AB04",
+     "A10AC04",
+     "A10AD04"
+    ],
+    "sections": [
+     "Insulins"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "A10B": [
+   {
+    "name": "canagliflozin",
+    "atc": [
+     "A10BK02"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "dapagliflozin",
+    "atc": [
+     "A10BK01"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "dulaglutide",
+    "atc": [
+     "A10BJ05"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "empagliflozin",
+    "atc": [
+     "A10BK03"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "gliclazide",
+    "atc": [
+     "A10BB09"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "liraglutide",
+    "atc": [
+     "A10BJ02"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "metformin",
+    "atc": [
+     "A10BA02"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "semaglutide",
+    "atc": [
+     "A10BJ06"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tirzepatide",
+    "atc": [
+     "A10BX16"
+    ],
+    "sections": [
+     "Hypoglycaemic agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "A11A": [
+   {
+    "name": "multiple micronutrient powder",
+    "atc": [
+     "A11AA01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "multiple micronutrient supplement",
+    "atc": [
+     "A11AA01"
+    ],
+    "sections": [
+     "Other medicines administered to the mother"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A11C": [
+   {
+    "name": "calcitriol",
+    "atc": [
+     "A11CC04"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "colecalciferol",
+    "atc": [
+     "A11CC05"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ergocalciferol",
+    "atc": [
+     "A11CC01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "retinol",
+    "atc": [
+     "A11CA01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A11D": [
+   {
+    "name": "thiamine",
+    "atc": [
+     "A11DA01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A11G": [
+   {
+    "name": "ascorbic acid",
+    "atc": [
+     "A11GA01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A11H": [
+   {
+    "name": "nicotinamide",
+    "atc": [
+     "A11HA01"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pyridoxine",
+    "atc": [
+     "A11HA02"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "riboflavin",
+    "atc": [
+     "A11HA04"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A12A": [
+   {
+    "name": "calcium",
+    "atc": [
+     "A12AA20"
+    ],
+    "sections": [
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "calcium gluconate",
+    "atc": [
+     "A12AA03"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Vitamins and minerals"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A12B": [
+   {
+    "name": "potassium chloride",
+    "atc": [
+     "A12BA01"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Oral",
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "A12C": [
+   {
+    "name": "zinc sulfate",
+    "atc": [
+     "A12CB01"
+    ],
+    "sections": [
+     "Medicines for diarrhoea"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B01A": [
+   {
+    "name": "acenocoumarol",
+    "atc": [
+     "B01AA07"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "acetylsalicylic acid",
+    "atc": [
+     "B01AC06"
+    ],
+    "sections": [
+     "Anti-platelet medicines",
+     "Medicines for acute migraine attacks",
+     "Medicines for juvenile joint diseases",
+     "Non-opioids and non-steroidal anti-inflammatory medicines (NSAIMs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "alteplase",
+    "atc": [
+     "B01AD02"
+    ],
+    "sections": [
+     "Thrombolytic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "apixaban",
+    "atc": [
+     "B01AF02"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "clopidogrel",
+    "atc": [
+     "B01AC04"
+    ],
+    "sections": [
+     "Anti-platelet medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dabigatran",
+    "atc": [
+     "B01AE07"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dalteparin",
+    "atc": [
+     "B01AB04"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "edoxaban",
+    "atc": [
+     "B01AF03"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "enoxaparin",
+    "atc": [
+     "B01AB05"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "heparin sodium",
+    "atc": [
+     "B01AB01"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nadroparin",
+    "atc": [
+     "B01AB06"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "rivaroxaban",
+    "atc": [
+     "B01AF01"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "streptokinase",
+    "atc": [
+     "B01AD01"
+    ],
+    "sections": [
+     "Thrombolytic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "warfarin",
+    "atc": [
+     "B01AA03"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B02A": [
+   {
+    "name": "tranexamic acid",
+    "atc": [
+     "B02AA02"
+    ],
+    "sections": [
+     "Medicines affecting coagulation",
+     "Other medicines administered to the mother"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B02B": [
+   {
+    "name": "coagulation factor IX complex",
+    "atc": [
+     "B02BD04"
+    ],
+    "sections": [
+     "Coagulation factors"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "coagulation factor IX, plasma-derived",
+    "atc": [
+     "B02BD01",
+     "B02BD04"
+    ],
+    "sections": [
+     "Coagulation factors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "coagulation factor IX, recombinant",
+    "atc": [
+     "B02BD04"
+    ],
+    "sections": [
+     "Coagulation factors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "coagulation factor VIII, plasma-derived",
+    "atc": [
+     "B02BD02"
+    ],
+    "sections": [
+     "Coagulation factors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "coagulation factor VIII, recombinant",
+    "atc": [
+     "B02BD02"
+    ],
+    "sections": [
+     "Coagulation factors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "emicizumab",
+    "atc": [
+     "B02BX06"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "phytomenadione",
+    "atc": [
+     "B02BA01"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B03A": [
+   {
+    "name": "ferrous salt",
+    "atc": [
+     "B03AA02",
+     "B03AA07"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ferrous salt + folic acid",
+    "atc": [
+     "B03AD02",
+     "B03AD03",
+     "B03AD05"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B03B": [
+   {
+    "name": "folic acid",
+    "atc": [
+     "B03BB01"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hydroxocobalamin",
+    "atc": [
+     "B03BA03"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B03X": [
+   {
+    "name": "darbepoetin alfa",
+    "atc": [
+     "B03XA02"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "erythropoiesis-stimulating agents",
+    "atc": [
+     "B03XA01",
+     "B03XA02",
+     "B03XA03"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methoxy polyethylene glycol-epoetin beta",
+    "atc": [
+     "B03XA03"
+    ],
+    "sections": [
+     "Antianaemia medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "B05A": [
+   {
+    "name": "cryoprecipitate (pathogen-reduced)",
+    "atc": [
+     "B05AA02"
+    ],
+    "sections": [
+     "Blood and blood components"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dextran 70",
+    "atc": [
+     "B05AA05"
+    ],
+    "sections": [
+     "Plasma substitutes"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fresh-frozen plasma",
+    "atc": [
+     "B05AX03"
+    ],
+    "sections": [
+     "Blood and blood components"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "platelets",
+    "atc": [
+     "B05AX02"
+    ],
+    "sections": [
+     "Blood and blood components"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "red blood cells",
+    "atc": [
+     "B05AX01"
+    ],
+    "sections": [
+     "Blood and blood components"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B05B": [
+   {
+    "name": "compound sodium lactate solution",
+    "atc": [
+     "B05BB01"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "glucose + sodium chloride",
+    "atc": [
+     "B05BB02"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mannitol",
+    "atc": [
+     "B05BC01"
+    ],
+    "sections": [
+     "Diuretics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B05C": [
+   {
+    "name": "glucose",
+    "atc": [
+     "B05CX01"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "B05X": [
+   {
+    "name": "magnesium sulfate",
+    "atc": [
+     "B05XA05"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "potassium chloride",
+    "atc": [
+     "B05XA01"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Oral",
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium chloride",
+    "atc": [
+     "B05XA03"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium hydrogen carbonate",
+    "atc": [
+     "B05XA02"
+    ],
+    "sections": [
+     "Solutions correcting water, electrolyte and acid-base disturbances > Parenteral"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C01A": [
+   {
+    "name": "digoxin",
+    "atc": [
+     "C01AA05"
+    ],
+    "sections": [
+     "Antiarrhythmic medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C01B": [
+   {
+    "name": "amiodarone",
+    "atc": [
+     "C01BD01"
+    ],
+    "sections": [
+     "Antiarrhythmic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lidocaine",
+    "atc": [
+     "C01BB01"
+    ],
+    "sections": [
+     "Antiarrhythmic medicines",
+     "Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C01C": [
+   {
+    "name": "dopamine",
+    "atc": [
+     "C01CA04"
+    ],
+    "sections": [
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ephedrine",
+    "atc": [
+     "C01CA26"
+    ],
+    "sections": [
+     "Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "epinephrine",
+    "atc": [
+     "C01CA24"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiarrhythmic medicines",
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease",
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C01D": [
+   {
+    "name": "glyceryl trinitrate",
+    "atc": [
+     "C01DA02"
+    ],
+    "sections": [
+     "Antianginal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isosorbide dinitrate",
+    "atc": [
+     "C01DA08"
+    ],
+    "sections": [
+     "Antianginal medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C01E": [
+   {
+    "name": "alprostadil (prostaglandin E1)",
+    "atc": [
+     "C01EA01"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ibuprofen",
+    "atc": [
+     "C01EB16"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]",
+     "Medicines for acute migraine attacks",
+     "Non-opioids and non-steroidal anti-inflammatory medicines (NSAIMs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "indometacin",
+    "atc": [
+     "C01EB03"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "C02A": [
+   {
+    "name": "methyldopa",
+    "atc": [
+     "C02AB01"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C02D": [
+   {
+    "name": "hydralazine",
+    "atc": [
+     "C02DB02"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium nitroprusside",
+    "atc": [
+     "C02DD01"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C03A": [
+   {
+    "name": "chlorothiazide",
+    "atc": [
+     "C03AA04"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hydrochlorothiazide",
+    "atc": [
+     "C03AA03"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Diuretics",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C03B": [
+   {
+    "name": "chlortalidone",
+    "atc": [
+     "C03BA04"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "indapamide",
+    "atc": [
+     "C03BA11"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "C03C": [
+   {
+    "name": "bumetanide",
+    "atc": [
+     "C03CA02"
+    ],
+    "sections": [
+     "Diuretics",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "furosemide",
+    "atc": [
+     "C03CA01"
+    ],
+    "sections": [
+     "Diuretics",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "torasemide",
+    "atc": [
+     "C03CA04"
+    ],
+    "sections": [
+     "Diuretics",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "C03D": [
+   {
+    "name": "amiloride",
+    "atc": [
+     "C03DB01"
+    ],
+    "sections": [
+     "Diuretics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "spironolactone",
+    "atc": [
+     "C03DA01"
+    ],
+    "sections": [
+     "Diuretics",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C05A": [
+   {
+    "name": "dexamethasone",
+    "atc": [
+     "C05AA09"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiemetic medicines",
+     "Hormones and antihormones",
+     "Medicines for other common symptoms in palliative care",
+     "Other medicines administered to the mother"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "C05AA04"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "C07A": [
+   {
+    "name": "atenolol",
+    "atc": [
+     "C07AB03"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "bisoprolol",
+    "atc": [
+     "C07AB07"
+    ],
+    "sections": [
+     "Antianginal medicines",
+     "Antiarrhythmic medicines",
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "carvedilol",
+    "atc": [
+     "C07AG02"
+    ],
+    "sections": [
+     "Antianginal medicines",
+     "Antiarrhythmic medicines",
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "metoprolol",
+    "atc": [
+     "C07AB02"
+    ],
+    "sections": [
+     "Antianginal medicines",
+     "Antiarrhythmic medicines",
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "propranolol",
+    "atc": [
+     "C07AA05"
+    ],
+    "sections": [
+     "Medicines for migraine prophylaxis"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C08C": [
+   {
+    "name": "amlodipine",
+    "atc": [
+     "C08CA01"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nifedipine",
+    "atc": [
+     "C08CA05"
+    ],
+    "sections": [
+     "Antioxytocics (tocolytics)"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C08D": [
+   {
+    "name": "verapamil",
+    "atc": [
+     "C08DA01"
+    ],
+    "sections": [
+     "Antianginal medicines",
+     "Antiarrhythmic medicines",
+     "Medicines for cluster headache"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C09A": [
+   {
+    "name": "enalapril",
+    "atc": [
+     "C09AA02"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C09B": [
+   {
+    "name": "lisinopril + amlodipine",
+    "atc": [
+     "C09BB03"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lisinopril + hydrochlorothiazide",
+    "atc": [
+     "C09BA03"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "perindopril + amlodipine + indapamide",
+    "atc": [
+     "C09BX01"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C09C": [
+   {
+    "name": "losartan",
+    "atc": [
+     "C09CA01"
+    ],
+    "sections": [
+     "Antihypertensive medicines",
+     "Medicines used in heart failure"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C09D": [
+   {
+    "name": "telmisartan + amlodipine",
+    "atc": [
+     "C09DB04"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "telmisartan + hydrochlorothiazide",
+    "atc": [
+     "C09DA07"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "valsartan + amlodipine + hydrochlorothiazide",
+    "atc": [
+     "C09DX01"
+    ],
+    "sections": [
+     "Antihypertensive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C10A": [
+   {
+    "name": "atorvastatin",
+    "atc": [
+     "C10AA05"
+    ],
+    "sections": [
+     "Lipid-lowering agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluvastatin",
+    "atc": [
+     "C10AA04"
+    ],
+    "sections": [
+     "Lipid-lowering agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "lovastatin",
+    "atc": [
+     "C10AA02"
+    ],
+    "sections": [
+     "Lipid-lowering agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "pravastatin",
+    "atc": [
+     "C10AA03"
+    ],
+    "sections": [
+     "Lipid-lowering agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "simvastatin",
+    "atc": [
+     "C10AA01"
+    ],
+    "sections": [
+     "Lipid-lowering agents"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "C10B": [
+   {
+    "name": "acetylsalicylic acid + atorvastatin + ramipril",
+    "atc": [
+     "C10BX06"
+    ],
+    "sections": [
+     "Fixed-dose combinations for prevention of atherosclerotic cardiovascular disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "atorvastatin + perindopril + amlodipine",
+    "atc": [
+     "C10BX11"
+    ],
+    "sections": [
+     "Fixed-dose combinations for prevention of atherosclerotic cardiovascular disease"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D01A": [
+   {
+    "name": "miconazole",
+    "atc": [
+     "D01AC02"
+    ],
+    "sections": [
+     "Dermatological medicines > Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "salicylic acid",
+    "atc": [
+     "D01AE12"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "selenium sulfide",
+    "atc": [
+     "D01AE13"
+    ],
+    "sections": [
+     "Dermatological medicines > Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "terbinafine",
+    "atc": [
+     "D01AE15"
+    ],
+    "sections": [
+     "Dermatological medicines > Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D01B": [
+   {
+    "name": "griseofulvin",
+    "atc": [
+     "D01BA01"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D02A": [
+   {
+    "name": "calamine",
+    "atc": [
+     "D02AB"
+    ],
+    "sections": [
+     "Dermatological medicines > Anti-inflammatory and antipruritic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "urea",
+    "atc": [
+     "D02AE01"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Dermatological medicines > Moisturizers"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D05A": [
+   {
+    "name": "calcipotriol",
+    "atc": [
+     "D05AX02"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "calcitriol",
+    "atc": [
+     "D05AX03"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "coal tar",
+    "atc": [
+     "D05AA"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tacalcitol",
+    "atc": [
+     "D05AX04"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "D06A": [
+   {
+    "name": "amikacin",
+    "atc": [
+     "D06AX12"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antituberculosis medicines",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "chlortetracycline",
+    "atc": [
+     "D06AA02"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "mupirocin",
+    "atc": [
+     "D06AX09"
+    ],
+    "sections": [
+     "Dermatological medicines > Anti-infective medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxytetracycline",
+    "atc": [
+     "D06AA03"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "D06B": [
+   {
+    "name": "podophyllotoxin",
+    "atc": [
+     "D06BB04"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "podophyllum resin",
+    "atc": [
+     "D06BB04"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "silver sulfadiazine",
+    "atc": [
+     "D06BA01"
+    ],
+    "sections": [
+     "Dermatological medicines > Anti-infective medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D07A": [
+   {
+    "name": "beclometasone",
+    "atc": [
+     "D07AC15"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "betamethasone",
+    "atc": [
+     "D07AC01"
+    ],
+    "sections": [
+     "Dermatological medicines > Anti-inflammatory and antipruritic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fluticasone",
+    "atc": [
+     "D07AC17"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hydrocortisone",
+    "atc": [
+     "D07AA02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Dermatological medicines > Anti-inflammatory and antipruritic medicines",
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mometasone",
+    "atc": [
+     "D07AC13"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "D07AA03"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "D07X": [
+   {
+    "name": "mometasone",
+    "atc": [
+     "D07XC03"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "D07XA02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "D08A": [
+   {
+    "name": "alcohol based hand rub",
+    "atc": [
+     "D08AX08"
+    ],
+    "sections": [
+     "Disinfectants"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "chlorhexidine",
+    "atc": [
+     "D08AC02"
+    ],
+    "sections": [
+     "Antiseptics",
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "chloroxylenol",
+    "atc": [
+     "D08AE05"
+    ],
+    "sections": [
+     "Disinfectants"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethanol",
+    "atc": [
+     "D08AX08"
+    ],
+    "sections": [
+     "Antiseptics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "iodine",
+    "atc": [
+     "D08AG03"
+    ],
+    "sections": [
+     "Antiseptics",
+     "Vitamins and minerals"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "potassium iodide",
+    "atc": [
+     "D08AG03"
+    ],
+    "sections": [
+     "Antifungal medicines",
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "potassium permanganate",
+    "atc": [
+     "D08AX06"
+    ],
+    "sections": [
+     "Dermatological medicines > Anti-infective medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "povidone iodine",
+    "atc": [
+     "D08AG02"
+    ],
+    "sections": [
+     "Antiseptics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "propanol",
+    "atc": [
+     "D08AX03"
+    ],
+    "sections": [
+     "Antiseptics"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "D10A": [
+   {
+    "name": "benzoyl peroxide",
+    "atc": [
+     "D10AE01"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "D11A": [
+   {
+    "name": "glycopyrronium",
+    "atc": [
+     "D11AA01"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "G01A": [
+   {
+    "name": "clotrimazole",
+    "atc": [
+     "G01AF02"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxytetracycline",
+    "atc": [
+     "G01AA07"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tinidazole",
+    "atc": [
+     "G01AF21"
+    ],
+    "sections": [
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "G02A": [
+   {
+    "name": "dinoprostone (prostaglandin E2)",
+    "atc": [
+     "G02AD02"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "ergometrine",
+    "atc": [
+     "G02AB03"
+    ],
+    "sections": [
+     "Uterotonics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methylergometrine",
+    "atc": [
+     "G02AB01"
+    ],
+    "sections": [
+     "Uterotonics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "misoprostol",
+    "atc": [
+     "G02AD06"
+    ],
+    "sections": [
+     "Medicines for medical abortion",
+     "Uterotonics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G02B": [
+   {
+    "name": "copper-containing intrauterine device",
+    "atc": [
+     "G02BA02"
+    ],
+    "sections": [
+     "Intrauterine devices"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethinylestradiol + etonogestrel",
+    "atc": [
+     "G02BB01"
+    ],
+    "sections": [
+     "Intravaginal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levonorgestrel",
+    "atc": [
+     "G02BA03"
+    ],
+    "sections": [
+     "Intrauterine devices",
+     "Oral hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G02C": [
+   {
+    "name": "bromocriptine",
+    "atc": [
+     "G02CB01"
+    ],
+    "sections": [
+     "Medicines for disorders of the pituitary hormone system"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "cabergoline",
+    "atc": [
+     "G02CB03"
+    ],
+    "sections": [
+     "Medicines for disorders of the pituitary hormone system"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "naproxen",
+    "atc": [
+     "G02CC02"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "G03A": [
+   {
+    "name": "estradiol cypionate + medroxyprogesterone acetate",
+    "atc": [
+     "G03AA08"
+    ],
+    "sections": [
+     "Injectable hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethinylestradiol + levonorgestrel",
+    "atc": [
+     "G03AA07"
+    ],
+    "sections": [
+     "Oral hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethinylestradiol + norethisterone",
+    "atc": [
+     "G03AA05"
+    ],
+    "sections": [
+     "Oral hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "etonogestrel-releasing implant",
+    "atc": [
+     "G03AC08"
+    ],
+    "sections": [
+     "Implantable contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levonorgestrel",
+    "atc": [
+     "G03AC03",
+     "G03AD01"
+    ],
+    "sections": [
+     "Intrauterine devices",
+     "Oral hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levonorgestrel-releasing implant",
+    "atc": [
+     "G03AC03"
+    ],
+    "sections": [
+     "Implantable contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "medroxyprogesterone acetate",
+    "atc": [
+     "G03AC06"
+    ],
+    "sections": [
+     "Injectable hormonal contraceptives",
+     "Progestogens"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "norethisterone",
+    "atc": [
+     "G03AC01"
+    ],
+    "sections": [
+     "Progestogens"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "norethisterone enantate",
+    "atc": [
+     "G03AC01"
+    ],
+    "sections": [
+     "Injectable hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ulipristal",
+    "atc": [
+     "G03AD02"
+    ],
+    "sections": [
+     "Oral hormonal contraceptives"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G03B": [
+   {
+    "name": "testosterone",
+    "atc": [
+     "G03BA03"
+    ],
+    "sections": [
+     "Androgens"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G03D": [
+   {
+    "name": "medroxyprogesterone acetate",
+    "atc": [
+     "G03DA02"
+    ],
+    "sections": [
+     "Injectable hormonal contraceptives",
+     "Progestogens"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "norethisterone",
+    "atc": [
+     "G03DC02"
+    ],
+    "sections": [
+     "Progestogens"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "progesterone vaginal ring",
+    "atc": [
+     "G03DA04"
+    ],
+    "sections": [
+     "Intravaginal contraceptives"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G03G": [
+   {
+    "name": "clomifene",
+    "atc": [
+     "G03GB02"
+    ],
+    "sections": [
+     "Ovulation inducers"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "G03X": [
+   {
+    "name": "mifepristone - misoprostol",
+    "atc": [
+     "G03XB51"
+    ],
+    "sections": [
+     "Medicines for medical abortion"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H01B": [
+   {
+    "name": "carbetocin",
+    "atc": [
+     "H01BB03"
+    ],
+    "sections": [
+     "Uterotonics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "desmopressin",
+    "atc": [
+     "H01BA02"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxytocin",
+    "atc": [
+     "H01BB02"
+    ],
+    "sections": [
+     "Uterotonics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H01C": [
+   {
+    "name": "octreotide",
+    "atc": [
+     "H01CB02"
+    ],
+    "sections": [
+     "Medicines for disorders of the pituitary hormone system"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H02A": [
+   {
+    "name": "dexamethasone",
+    "atc": [
+     "H02AB02"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiemetic medicines",
+     "Hormones and antihormones",
+     "Medicines for other common symptoms in palliative care",
+     "Other medicines administered to the mother"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fludrocortisone",
+    "atc": [
+     "H02AA02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hydrocortisone",
+    "atc": [
+     "H02AB09"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Dermatological medicines > Anti-inflammatory and antipruritic medicines",
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methylprednisolone",
+    "atc": [
+     "H02AB04"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "H02AB06"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisone",
+    "atc": [
+     "H02AB07"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "triamcinolone hexacetonide",
+    "atc": [
+     "H02AB08"
+    ],
+    "sections": [
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H03A": [
+   {
+    "name": "levothyroxine",
+    "atc": [
+     "H03AA01"
+    ],
+    "sections": [
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H03B": [
+   {
+    "name": "carbimazole",
+    "atc": [
+     "H03BB01"
+    ],
+    "sections": [
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "methimazole",
+    "atc": [
+     "H03BB02"
+    ],
+    "sections": [
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "propylthiouracil",
+    "atc": [
+     "H03BA02"
+    ],
+    "sections": [
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H03C": [
+   {
+    "name": "iodine",
+    "atc": [
+     "H03CA"
+    ],
+    "sections": [
+     "Antiseptics",
+     "Vitamins and minerals"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "iodine + potassium iodide (Lugol's solution)",
+    "atc": [
+     "H03CA"
+    ],
+    "sections": [
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "H04A": [
+   {
+    "name": "glucagon",
+    "atc": [
+     "H04AA01"
+    ],
+    "sections": [
+     "Medicines for hypoglycaemia"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01A": [
+   {
+    "name": "chlortetracycline",
+    "atc": [
+     "J01AA03"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "doxycycline",
+    "atc": [
+     "J01AA02"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antimalarial medicines > Medicines for chemoprophylaxis in travellers"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxytetracycline",
+    "atc": [
+     "J01AA06"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "J01B": [
+   {
+    "name": "chloramphenicol",
+    "atc": [
+     "J01BA01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01C": [
+   {
+    "name": "amoxicillin",
+    "atc": [
+     "J01CA04"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "amoxicillin + clavulanic acid",
+    "atc": [
+     "J01CR02"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ampicillin",
+    "atc": [
+     "J01CA01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "benzathine benzylpenicillin",
+    "atc": [
+     "J01CE08"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "benzylpenicillin",
+    "atc": [
+     "J01CE01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cloxacillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dicloxacillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "flucloxacillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meticillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nafcillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxacillin",
+    "atc": [
+     "J01CF02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "phenoxymethylpenicillin",
+    "atc": [
+     "J01CE02"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "piperacillin + tazobactam",
+    "atc": [
+     "J01CR05"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "procaine benzylpenicillin",
+    "atc": [
+     "J01CE09"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01D": [
+   {
+    "name": "cefalexin",
+    "atc": [
+     "J01DB01"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cefazolin",
+    "atc": [
+     "J01DB04"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cefiderocol",
+    "atc": [
+     "J01DI04"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cefixime",
+    "atc": [
+     "J01DD08"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cefotaxime",
+    "atc": [
+     "J01DD01"
+    ],
+    "sections": [
+     "Medicines for bacterial central nervous system infections",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ceftazidime",
+    "atc": [
+     "J01DD02"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ceftazidime + avibactam",
+    "atc": [
+     "J01DD52"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ceftolozane + tazobactam",
+    "atc": [
+     "J01DI54"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ceftriaxone",
+    "atc": [
+     "J01DD04"
+    ],
+    "sections": [
+     "Medicines for bacterial central nervous system infections",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cefuroxime",
+    "atc": [
+     "J01DC02"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "imipenem + cilastatin",
+    "atc": [
+     "J01DH02"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meropenem",
+    "atc": [
+     "J01DH02"
+    ],
+    "sections": [
+     "Antituberculosis medicines",
+     "Medicines for bacterial central nervous system infections",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meropenem + vaborbactam",
+    "atc": [
+     "J01DH52"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01E": [
+   {
+    "name": "sulfadiazine",
+    "atc": [
+     "J01EC02"
+    ],
+    "sections": [
+     "Antipneumocystosis and antitoxoplasmosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sulfamethoxazole + trimethoprim",
+    "atc": [
+     "J01EE01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antipneumocystosis and antitoxoplasmosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "trimethoprim",
+    "atc": [
+     "J01EA01"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01F": [
+   {
+    "name": "azithromycin",
+    "atc": [
+     "J01FA10"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "clarithromycin",
+    "atc": [
+     "J01FA09"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "clindamycin",
+    "atc": [
+     "J01FF01"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "erythromycin",
+    "atc": [
+     "J01FA09"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J01G": [
+   {
+    "name": "amikacin",
+    "atc": [
+     "J01GB06"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antituberculosis medicines",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "gentamicin",
+    "atc": [
+     "J01GB03"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "kanamycin",
+    "atc": [
+     "J01GB04"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "netilmicin",
+    "atc": [
+     "J01GB07"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "plazomicin",
+    "atc": [
+     "J01GB14"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "streptomycin (injection)",
+    "atc": [
+     "J01GA01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tobramycin",
+    "atc": [
+     "J01GB01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "J01M": [
+   {
+    "name": "ciprofloxacin",
+    "atc": [
+     "J01MA02"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levofloxacin",
+    "atc": [
+     "J01MA12"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "moxifloxacin",
+    "atc": [
+     "J01MA14"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ofloxacin",
+    "atc": [
+     "J01MA01"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "J01X": [
+   {
+    "name": "colistin (injection)",
+    "atc": [
+     "J01XB01"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fosfomycin (injection)",
+    "atc": [
+     "J01XX01"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "linezolid",
+    "atc": [
+     "J01XX08"
+    ],
+    "sections": [
+     "Antituberculosis medicines",
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "metronidazole",
+    "atc": [
+     "J01XD01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nitrofurantoin",
+    "atc": [
+     "J01XE01"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "polymyxin B (injection)",
+    "atc": [
+     "J01XB02"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "spectinomycin",
+    "atc": [
+     "J01XX04"
+    ],
+    "sections": [
+     "Access group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tedizolid",
+    "atc": [
+     "J01XX11"
+    ],
+    "sections": [
+     "Reserve group antibiotics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tinidazole",
+    "atc": [
+     "J01XD02"
+    ],
+    "sections": [
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "vancomycin",
+    "atc": [
+     "J01XA01"
+    ],
+    "sections": [
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J02A": [
+   {
+    "name": "amphotericin B",
+    "atc": [
+     "J02AA01"
+    ],
+    "sections": [
+     "Antifungal medicines",
+     "Antileishmaniasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "anidulafungin",
+    "atc": [
+     "J02AX06"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "caspofungin",
+    "atc": [
+     "J02AX04"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluconazole",
+    "atc": [
+     "J02AC01"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "flucytosine",
+    "atc": [
+     "J02AX01"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "itraconazole",
+    "atc": [
+     "J02AC02"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "micafungin",
+    "atc": [
+     "J02AX05"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "voriconazole",
+    "atc": [
+     "J02AC03"
+    ],
+    "sections": [
+     "Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J04A": [
+   {
+    "name": "bedaquiline",
+    "atc": [
+     "J04AK05"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cycloserine",
+    "atc": [
+     "J04AB01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "delamanid",
+    "atc": [
+     "J04AK06"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethambutol",
+    "atc": [
+     "J04AK02"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethambutol + isoniazid + pyrazinamide + rifampicin",
+    "atc": [
+     "J04AM06"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethambutol + isoniazid + rifampicin",
+    "atc": [
+     "J04AB02",
+     "J04AC01",
+     "J04AK02"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethionamide",
+    "atc": [
+     "J04AD03"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoniazid",
+    "atc": [
+     "J04AC01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoniazid + pyrazinamide + rifampicin",
+    "atc": [
+     "J04AM05"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoniazid + pyridoxine + sulfamethoxazole + trimethoprim",
+    "atc": [
+     "J04AC51"
+    ],
+    "sections": [
+     "Medicines for prevention of HIV-related opportunistic infections"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoniazid + rifampicin",
+    "atc": [
+     "J04AM02"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoniazid + rifapentine",
+    "atc": [
+     "J04AC51"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "p-aminosalicylate sodium",
+    "atc": [
+     "J04AA01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pretomanid",
+    "atc": [
+     "J04AK08"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "protionamide",
+    "atc": [
+     "J04AD01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "pyrazinamide",
+    "atc": [
+     "J04AK01"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rifabutin",
+    "atc": [
+     "J04AB04"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rifampicin",
+    "atc": [
+     "J04AB02"
+    ],
+    "sections": [
+     "Antileprosy medicines",
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rifapentine",
+    "atc": [
+     "J04AB05"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "terizidone",
+    "atc": [
+     "J04AK03"
+    ],
+    "sections": [
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "J04B": [
+   {
+    "name": "clofazimine",
+    "atc": [
+     "J04BA01"
+    ],
+    "sections": [
+     "Antileprosy medicines",
+     "Antituberculosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dapsone",
+    "atc": [
+     "J04BA02"
+    ],
+    "sections": [
+     "Antileprosy medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J05A": [
+   {
+    "name": "abacavir",
+    "atc": [
+     "J05AF06"
+    ],
+    "sections": [
+     "Antiretrovirals > Nucleoside/Nucleotide reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "abacavir + dolutegravir + lamivudine",
+    "atc": [
+     "J05AR13"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "abacavir + lamivudine",
+    "atc": [
+     "J05AR02"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "aciclovir",
+    "atc": [
+     "J05AB01"
+    ],
+    "sections": [
+     "Antiherpes medicines",
+     "Medicines for viral central nervous system infections",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "atazanavir + ritonavir",
+    "atc": [
+     "J05AR23"
+    ],
+    "sections": [
+     "Antiretrovirals > Protease inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "daclatasvir",
+    "atc": [
+     "J05AP07"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "daclatasvir + sofosbuvir",
+    "atc": [
+     "J05AP07",
+     "J05AP08"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "darunavir",
+    "atc": [
+     "J05AE10"
+    ],
+    "sections": [
+     "Antiretrovirals > Protease inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dolutegravir",
+    "atc": [
+     "J05AJ03"
+    ],
+    "sections": [
+     "Antiretrovirals > Integrase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dolutegravir + lamivudine + tenofovir",
+    "atc": [
+     "J05AR27"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "efavirenz",
+    "atc": [
+     "J05AG03"
+    ],
+    "sections": [
+     "Antiretrovirals > Non-nucleoside reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "efavirenz + emtricitabine + tenofovir",
+    "atc": [
+     "J05AR06"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "efavirenz + lamivudine + tenofovir",
+    "atc": [
+     "J05AR11"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "emtricitabine + tenofovir",
+    "atc": [
+     "J05AR03"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "entecavir",
+    "atc": [
+     "J05AF10"
+    ],
+    "sections": [
+     "Medicines for hepatitis B > Nucleoside/Nucleotide reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "glecaprevir + pibrentasvir",
+    "atc": [
+     "J05AP57"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lamivudine",
+    "atc": [
+     "J05AF05"
+    ],
+    "sections": [
+     "Antiretrovirals > Nucleoside/Nucleotide reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lamivudine + zidovudine",
+    "atc": [
+     "J05AR01"
+    ],
+    "sections": [
+     "Fixed-dose combinations of antiretrovirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ledipasvir + sofosbuvir",
+    "atc": [
+     "J05AP51"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Non-pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lopinavir + ritonavir",
+    "atc": [
+     "J05AR10"
+    ],
+    "sections": [
+     "Antiretrovirals > Protease inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nevirapine",
+    "atc": [
+     "J05AG01"
+    ],
+    "sections": [
+     "Antiretrovirals > Non-nucleoside reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oseltamivir",
+    "atc": [
+     "J05AH02"
+    ],
+    "sections": [
+     "Other antivirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "raltegravir",
+    "atc": [
+     "J05AJ01"
+    ],
+    "sections": [
+     "Antiretrovirals > Integrase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ravidasvir",
+    "atc": [
+     "J05AP13"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ribavirin",
+    "atc": [
+     "J05AP01"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Other antivirals for hepatitis C"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ritonavir",
+    "atc": [
+     "J05AE03"
+    ],
+    "sections": [
+     "Antiretrovirals > Protease inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sofosbuvir",
+    "atc": [
+     "J05AP08"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sofosbuvir + velpatasvir",
+    "atc": [
+     "J05AP55"
+    ],
+    "sections": [
+     "Medicines for hepatitis C > Pangenotypic direct-acting antiviral combinations"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tenofovir disoproxil fumarate",
+    "atc": [
+     "J05AF07"
+    ],
+    "sections": [
+     "Antiretrovirals > Nucleoside/Nucleotide reverse transcriptase inhibitors",
+     "Medicines for hepatitis B > Nucleoside/Nucleotide reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "valaciclovir",
+    "atc": [
+     "J05AB11"
+    ],
+    "sections": [
+     "Medicines for viral central nervous system infections"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "valganciclovir",
+    "atc": [
+     "J05AB14"
+    ],
+    "sections": [
+     "Other antivirals"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "zidovudine",
+    "atc": [
+     "J05AF01"
+    ],
+    "sections": [
+     "Antiretrovirals > Nucleoside/Nucleotide reverse transcriptase inhibitors"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J06A": [
+   {
+    "name": "diphtheria antitoxin",
+    "atc": [
+     "J06AA01"
+    ],
+    "sections": [
+     "Immunologicals > Sera, immunoglobulins and monoclonal antibodies"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J06B": [
+   {
+    "name": "ansuvimab",
+    "atc": [
+     "J06BD04"
+    ],
+    "sections": [
+     "Medicines for Ebola virus disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "anti-D immunoglobulin",
+    "atc": [
+     "J06BB01"
+    ],
+    "sections": [
+     "Human immunoglobulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "anti-rabies immunoglobulin",
+    "atc": [
+     "J06BB05"
+    ],
+    "sections": [
+     "Human immunoglobulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "anti-tetanus immunoglobulin",
+    "atc": [
+     "J06BB02"
+    ],
+    "sections": [
+     "Human immunoglobulins"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "equine rabies immunoglobulin",
+    "atc": [
+     "J06BB05"
+    ],
+    "sections": [
+     "Immunologicals > Sera, immunoglobulins and monoclonal antibodies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "normal immunoglobulin",
+    "atc": [
+     "J06BA02"
+    ],
+    "sections": [
+     "Human immunoglobulins",
+     "Medicines for Guillain-Barré syndrome"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J07A": [
+   {
+    "name": "cholera vaccine",
+    "atc": [
+     "J07AE01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "diphtheria vaccine",
+    "atc": [
+     "J07AF01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "haemophilus influenzae type b vaccine",
+    "atc": [
+     "J07AG01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meningococcal meningitis vaccine",
+    "atc": [
+     "J07AH01",
+     "J07AH02",
+     "J07AH03",
+     "J07AH04",
+     "J07AH05",
+     "J07AH06",
+     "J07AH07",
+     "J07AH08",
+     "J07AH09",
+     "J07AH10"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pertussis vaccine",
+    "atc": [
+     "J07AJ02"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pneumococcal vaccine",
+    "atc": [
+     "J07AL01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tetanus vaccine",
+    "atc": [
+     "J07AM01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "typhoid vaccine",
+    "atc": [
+     "J07AP03"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J07B": [
+   {
+    "name": "dengue vaccine",
+    "atc": [
+     "J07BX04"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "Ebola vaccine",
+    "atc": [
+     "J07BX02"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hepatitis A vaccine",
+    "atc": [
+     "J07BC02"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hepatitis B vaccine",
+    "atc": [
+     "J07BC01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "human papilloma virus (HPV) vaccine",
+    "atc": [
+     "J07BM01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "influenza vaccine (seasonal)",
+    "atc": [
+     "J07BB01",
+     "J07BB02",
+     "J07BB03"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "Japanese encephalitis vaccine",
+    "atc": [
+     "J07BA02",
+     "J07BA03"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "measles vaccine",
+    "atc": [
+     "J07BD01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mpox vaccine",
+    "atc": [
+     "J07BX01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mumps vaccine",
+    "atc": [
+     "J07BE01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "poliomyelitis vaccine",
+    "atc": [
+     "J07BF01",
+     "J07BF02",
+     "J07BF03",
+     "J07BF04"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rabies vaccine",
+    "atc": [
+     "J07BG01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "respiratory syncytial virus vaccine",
+    "atc": [
+     "J07BX05"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rotavirus vaccine",
+    "atc": [
+     "J07BH01",
+     "J07BH02"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rubella vaccine",
+    "atc": [
+     "J07BJ01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tick-borne encephalitis vaccine",
+    "atc": [
+     "J07BA01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "varicella vaccine",
+    "atc": [
+     "J07BK01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "yellow fever vaccine",
+    "atc": [
+     "J07BL01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "J07X": [
+   {
+    "name": "malaria vaccine",
+    "atc": [
+     "J07XA01"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01A": [
+   {
+    "name": "bendamustine",
+    "atc": [
+     "L01AA09"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "chlorambucil",
+    "atc": [
+     "L01AA02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cyclophosphamide",
+    "atc": [
+     "L01AA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dacarbazine",
+    "atc": [
+     "L01AX04"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dexamethasone",
+    "atc": [
+     "L01AA01"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiemetic medicines",
+     "Hormones and antihormones",
+     "Medicines for other common symptoms in palliative care",
+     "Other medicines administered to the mother"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "doxorubicin",
+    "atc": [
+     "L01AA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ifosfamide",
+    "atc": [
+     "L01AA06"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "melphalan",
+    "atc": [
+     "L01AA03"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01B": [
+   {
+    "name": "capecitabine",
+    "atc": [
+     "L01BC06"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cytarabine",
+    "atc": [
+     "L01BC01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fludarabine",
+    "atc": [
+     "L01BB05"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fluorouracil",
+    "atc": [
+     "L01BC02"
+    ],
+    "sections": [
+     "Cytotoxic medicines",
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "gemcitabine",
+    "atc": [
+     "L01BC05"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mercaptopurine",
+    "atc": [
+     "L01BB02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methotrexate",
+    "atc": [
+     "L01BA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines",
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Disease-modifying anti-rheumatic drugs (DMARDs)",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tioguanine",
+    "atc": [
+     "L01BB03"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01C": [
+   {
+    "name": "docetaxel",
+    "atc": [
+     "L01CD02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "etoposide",
+    "atc": [
+     "L01CB01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "irinotecan",
+    "atc": [
+     "L01CE02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "paclitaxel",
+    "atc": [
+     "L01CD01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "vinblastine",
+    "atc": [
+     "L01CA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "vincristine",
+    "atc": [
+     "L01CA02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "vinorelbine",
+    "atc": [
+     "L01CA04"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01D": [
+   {
+    "name": "bleomycin",
+    "atc": [
+     "L01DC01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dactinomycin",
+    "atc": [
+     "L01DA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "daunorubicin",
+    "atc": [
+     "L01DB02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "doxorubicin",
+    "atc": [
+     "L01DB01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "doxorubicin (as pegylated liposomal)",
+    "atc": [
+     "L01DB01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01E": [
+   {
+    "name": "afatinib",
+    "atc": [
+     "L01EB03"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "dasatinib",
+    "atc": [
+     "L01EA02"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "erlotinib",
+    "atc": [
+     "L01EB02"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "everolimus",
+    "atc": [
+     "L01EG02"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "gefitinib",
+    "atc": [
+     "L01EB01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "ibrutinib",
+    "atc": [
+     "L01EL01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "imatinib",
+    "atc": [
+     "L01EA01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nilotinib",
+    "atc": [
+     "L01EA03"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "zanubrutinib",
+    "atc": [
+     "L01EL03"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "L01F": [
+   {
+    "name": "atezolizumab",
+    "atc": [
+     "L01FF05"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "blinatumomab",
+    "atc": [
+     "L01FX07"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cemiplimab",
+    "atc": [
+     "L01FF06"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "nivolumab",
+    "atc": [
+     "L01FF01"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "pembrolizumab",
+    "atc": [
+     "L01FF02"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rituximab",
+    "atc": [
+     "L01FA01"
+    ],
+    "sections": [
+     "Medicines for multiple sclerosis",
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "trastuzumab",
+    "atc": [
+     "L01FD01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L01X": [
+   {
+    "name": "all-trans retinoic acid",
+    "atc": [
+     "L01XF01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "arsenic trioxide",
+    "atc": [
+     "L01XX27"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "asparaginase",
+    "atc": [
+     "L01XX02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "bortezomib",
+    "atc": [
+     "L01XG01"
+    ],
+    "sections": [
+     "Targeted therapies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "carboplatin",
+    "atc": [
+     "L01XA02"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cisplatin",
+    "atc": [
+     "L01XA01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hydroxyurea (hydroxycarbamide)",
+    "atc": [
+     "L01XX05"
+    ],
+    "sections": [
+     "Cytotoxic medicines",
+     "Medicines for haemoglobinopathies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxaliplatin",
+    "atc": [
+     "L01XA03"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pegaspargase",
+    "atc": [
+     "L01XX24"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "procarbazine",
+    "atc": [
+     "L01XB01"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L02A": [
+   {
+    "name": "goserelin",
+    "atc": [
+     "L02AE03"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "leuprorelin",
+    "atc": [
+     "L02AE02"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "triptorelin",
+    "atc": [
+     "L02AE04"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "L02B": [
+   {
+    "name": "abiraterone",
+    "atc": [
+     "L02BX03"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "anastrozole",
+    "atc": [
+     "L02BG03"
+    ],
+    "sections": [
+     "Hormones and antihormones",
+     "Ovulation inducers"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "bicalutamide",
+    "atc": [
+     "L02BB03"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "enzalutamide",
+    "atc": [
+     "L02BB04"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "flutamide",
+    "atc": [
+     "L02BB01"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "letrozole",
+    "atc": [
+     "L02BG04"
+    ],
+    "sections": [
+     "Ovulation inducers"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nilutamide",
+    "atc": [
+     "L02BB02"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tamoxifen",
+    "atc": [
+     "L02BA01"
+    ],
+    "sections": [
+     "Hormones and antihormones"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L03A": [
+   {
+    "name": "BCG vaccine",
+    "atc": [
+     "L03AX03"
+    ],
+    "sections": [
+     "Immunologicals > Vaccines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "filgrastim",
+    "atc": [
+     "L03AA02"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "glatiramer acetate",
+    "atc": [
+     "L03AX13"
+    ],
+    "sections": [
+     "Medicines for multiple sclerosis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pegfilgrastim",
+    "atc": [
+     "L03AA13"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "L04A": [
+   {
+    "name": "adalimumab",
+    "atc": [
+     "L04AB04"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Immunomodulators for non-malignant disease",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "azathioprine",
+    "atc": [
+     "L04AX01"
+    ],
+    "sections": [
+     "Disease-modifying anti-rheumatic drugs (DMARDs)",
+     "Immunomodulators for non-malignant disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "certolizumab pegol",
+    "atc": [
+     "L04AB05"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Immunomodulators for non-malignant disease",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "ciclosporin",
+    "atc": [
+     "L04AD01"
+    ],
+    "sections": [
+     "Immunomodulators for non-malignant disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "cladribine",
+    "atc": [
+     "L04AA40"
+    ],
+    "sections": [
+     "Medicines for multiple sclerosis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "etanercept",
+    "atc": [
+     "L04AB01"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Immunomodulators for non-malignant disease",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "golimumab",
+    "atc": [
+     "L04AB06"
+    ],
+    "sections": [
+     "Immunomodulators for non-malignant disease",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "infliximab",
+    "atc": [
+     "L04AB02"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Immunomodulators for non-malignant disease",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "lenalidomide",
+    "atc": [
+     "L04AX04"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methotrexate",
+    "atc": [
+     "L04AX03"
+    ],
+    "sections": [
+     "Cytotoxic medicines",
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation",
+     "Disease-modifying anti-rheumatic drugs (DMARDs)",
+     "Medicines for juvenile joint diseases"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tacrolimus",
+    "atc": [
+     "L04AD02"
+    ],
+    "sections": [
+     "Immunomodulators for non-malignant disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "thalidomide",
+    "atc": [
+     "L04AX02"
+    ],
+    "sections": [
+     "Immunomodulators"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ustekinumab",
+    "atc": [
+     "L04AC05"
+    ],
+    "sections": [
+     "Dermatological medicines > Medicines affecting skin differentiation and proliferation"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "M01A": [
+   {
+    "name": "ibuprofen",
+    "atc": [
+     "M01AE01"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]",
+     "Medicines for acute migraine attacks",
+     "Non-opioids and non-steroidal anti-inflammatory medicines (NSAIMs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "indometacin",
+    "atc": [
+     "M01AB01"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "naproxen",
+    "atc": [
+     "M01AE02"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "M01C": [
+   {
+    "name": "penicillamine",
+    "atc": [
+     "M01CC01"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Disease-modifying anti-rheumatic drugs (DMARDs)"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "M02A": [
+   {
+    "name": "indometacin",
+    "atc": [
+     "M02AA23"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "naproxen",
+    "atc": [
+     "M02AA12"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "M03A": [
+   {
+    "name": "atracurium",
+    "atc": [
+     "M03AC04"
+    ],
+    "sections": [
+     "Muscle relaxants (peripherally-acting) and cholinesterase inhibitors"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "suxamethonium",
+    "atc": [
+     "M03AB01"
+    ],
+    "sections": [
+     "Muscle relaxants (peripherally-acting) and cholinesterase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "vecuronium",
+    "atc": [
+     "M03AC03"
+    ],
+    "sections": [
+     "Muscle relaxants (peripherally-acting) and cholinesterase inhibitors"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "M03B": [
+   {
+    "name": "baclofen",
+    "atc": [
+     "M03BX01"
+    ],
+    "sections": [
+     "Medicines for cerebral palsy"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "M04A": [
+   {
+    "name": "allopurinol",
+    "atc": [
+     "M04AA01"
+    ],
+    "sections": [
+     "Medicines used to treat gout",
+     "Supportive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "M05B": [
+   {
+    "name": "zoledronic acid",
+    "atc": [
+     "M05BA08"
+    ],
+    "sections": [
+     "Supportive medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N01A": [
+   {
+    "name": "fentanyl",
+    "atc": [
+     "N01AH01"
+    ],
+    "sections": [
+     "Opioid analgesics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "isoflurane",
+    "atc": [
+     "N01AB06"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Inhalational medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ketamine",
+    "atc": [
+     "N01AX03"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Injectable medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nitrous oxide",
+    "atc": [
+     "N01AX13"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Inhalational medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "propofol",
+    "atc": [
+     "N01AX10"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Injectable medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sevoflurane",
+    "atc": [
+     "N01AB08"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Inhalational medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "thiopental",
+    "atc": [
+     "N01AF03"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Injectable medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N01B": [
+   {
+    "name": "bupivacaine",
+    "atc": [
+     "N01BB01"
+    ],
+    "sections": [
+     "Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lidocaine",
+    "atc": [
+     "N01BB02"
+    ],
+    "sections": [
+     "Antiarrhythmic medicines",
+     "Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lidocaine + epinephrine",
+    "atc": [
+     "N01BB52"
+    ],
+    "sections": [
+     "Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N02A": [
+   {
+    "name": "buprenorphine",
+    "atc": [
+     "N02AE01"
+    ],
+    "sections": [
+     "Medicines for opioid use disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "hydromorphone",
+    "atc": [
+     "N02AA03"
+    ],
+    "sections": [
+     "Opioid analgesics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "morphine",
+    "atc": [
+     "N02AA01"
+    ],
+    "sections": [
+     "Opioid analgesics",
+     "Preoperative medication and sedation for short-term procedures"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxycodone",
+    "atc": [
+     "N02AA05"
+    ],
+    "sections": [
+     "Opioid analgesics"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N02B": [
+   {
+    "name": "acetylsalicylic acid",
+    "atc": [
+     "N02BA01"
+    ],
+    "sections": [
+     "Anti-platelet medicines",
+     "Medicines for acute migraine attacks",
+     "Medicines for juvenile joint diseases",
+     "Non-opioids and non-steroidal anti-inflammatory medicines (NSAIMs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "paracetamol (acetaminophen)",
+    "atc": [
+     "N02BE01"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks",
+     "Non-opioids and non-steroidal anti-inflammatory medicines (NSAIMs)"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N02C": [
+   {
+    "name": "eletriptan",
+    "atc": [
+     "N02CC06"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "sumatriptan",
+    "atc": [
+     "N02CC01"
+    ],
+    "sections": [
+     "Medicines for acute migraine attacks",
+     "Medicines for cluster headache"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N03A": [
+   {
+    "name": "carbamazepine",
+    "atc": [
+     "N03AF01"
+    ],
+    "sections": [
+     "Antiseizure medicines",
+     "Medicines for bipolar disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ethosuximide",
+    "atc": [
+     "N03AD01"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "lamotrigine",
+    "atc": [
+     "N03AX09"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levetiracetam",
+    "atc": [
+     "N03AX14"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "phenobarbital",
+    "atc": [
+     "N03AA02"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "phenytoin",
+    "atc": [
+     "N03AB02"
+    ],
+    "sections": [
+     "Antiseizure medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "valproic acid (sodium valproate)",
+    "atc": [
+     "N03AG01"
+    ],
+    "sections": [
+     "Antiseizure medicines",
+     "Medicines for bipolar disorders"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N04A": [
+   {
+    "name": "biperiden",
+    "atc": [
+     "N04AA02"
+    ],
+    "sections": [
+     "Medicines for parkinsonism"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "trihexyphenidyl",
+    "atc": [
+     "N04AA01"
+    ],
+    "sections": [
+     "Medicines for parkinsonism"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N04B": [
+   {
+    "name": "bromocriptine",
+    "atc": [
+     "N04BC01"
+    ],
+    "sections": [
+     "Medicines for disorders of the pituitary hormone system"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "levodopa + carbidopa",
+    "atc": [
+     "N04BA02"
+    ],
+    "sections": [
+     "Medicines for parkinsonism"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N05A": [
+   {
+    "name": "aripiprazole",
+    "atc": [
+     "N05AX12"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "chlorpromazine",
+    "atc": [
+     "N05AA01"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "clozapine",
+    "atc": [
+     "N05AH02"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fluphenazine",
+    "atc": [
+     "N05AB02"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "haloperidol",
+    "atc": [
+     "N05AD01"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care",
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "haloperidol decanoate",
+    "atc": [
+     "N05AD01"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "lithium carbonate",
+    "atc": [
+     "N05AN01"
+    ],
+    "sections": [
+     "Medicines for bipolar disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "olanzapine",
+    "atc": [
+     "N05AH03"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "paliperidone",
+    "atc": [
+     "N05AX13"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "quetiapine",
+    "atc": [
+     "N05AH04"
+    ],
+    "sections": [
+     "Medicines for bipolar disorders",
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "risperidone",
+    "atc": [
+     "N05AX08"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "zuclopenthixol decanoate",
+    "atc": [
+     "N05AF05"
+    ],
+    "sections": [
+     "Medicines for psychotic disorders"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N05B": [
+   {
+    "name": "diazepam",
+    "atc": [
+     "N05BA01"
+    ],
+    "sections": [
+     "Antiseizure medicines",
+     "Medicines for anxiety disorders",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "lorazepam",
+    "atc": [
+     "N05BA06"
+    ],
+    "sections": [
+     "Antiseizure medicines",
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N05C": [
+   {
+    "name": "midazolam",
+    "atc": [
+     "N05CD08"
+    ],
+    "sections": [
+     "Antiseizure medicines",
+     "Medicines for other common symptoms in palliative care",
+     "Preoperative medication and sedation for short-term procedures"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "thiopental",
+    "atc": [
+     "N05CA19"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Injectable medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N06A": [
+   {
+    "name": "amitriptyline",
+    "atc": [
+     "N06AA09"
+    ],
+    "sections": [
+     "Medicines for depressive disorders",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "bupropion",
+    "atc": [
+     "N06AX12"
+    ],
+    "sections": [
+     "Medicines for nicotine use disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "citalopram",
+    "atc": [
+     "N06AB04"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "clomipramine",
+    "atc": [
+     "N06AA04"
+    ],
+    "sections": [
+     "Medicines for obsessive compulsive disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "escitalopram",
+    "atc": [
+     "N06AB10"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluoxetine",
+    "atc": [
+     "N06AB03"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders",
+     "Medicines for depressive disorders",
+     "Medicines for obsessive compulsive disorders",
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fluvoxamine",
+    "atc": [
+     "N06AB08"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "paroxetine",
+    "atc": [
+     "N06AB05"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "sertraline",
+    "atc": [
+     "N06AB06"
+    ],
+    "sections": [
+     "Medicines for anxiety disorders"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "N06B": [
+   {
+    "name": "caffeine citrate",
+    "atc": [
+     "N06BC01"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N07A": [
+   {
+    "name": "carbachol",
+    "atc": [
+     "N07AB01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "neostigmine",
+    "atc": [
+     "N07AA01"
+    ],
+    "sections": [
+     "Medicines for myasthenia gravis",
+     "Muscle relaxants (peripherally-acting) and cholinesterase inhibitors"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pyridostigmine",
+    "atc": [
+     "N07AA02"
+    ],
+    "sections": [
+     "Medicines for myasthenia gravis",
+     "Muscle relaxants (peripherally-acting) and cholinesterase inhibitors"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "N07B": [
+   {
+    "name": "acamprosate calcium",
+    "atc": [
+     "N07BB03"
+    ],
+    "sections": [
+     "Medicines for alcohol use disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "buprenorphine",
+    "atc": [
+     "N07BC01"
+    ],
+    "sections": [
+     "Medicines for opioid use disorders"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "cytisine (cytisinicline)",
+    "atc": [
+     "N07BA04"
+    ],
+    "sections": [
+     "Medicines for nicotine use disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methadone",
+    "atc": [
+     "N07BC02"
+    ],
+    "sections": [
+     "Medicines for opioid use disorders",
+     "Opioid analgesics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "naltrexone",
+    "atc": [
+     "N07BB04"
+    ],
+    "sections": [
+     "Medicines for alcohol use disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nicotine replacement therapy",
+    "atc": [
+     "N07BA01"
+    ],
+    "sections": [
+     "Medicines for nicotine use disorders"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "varenicline",
+    "atc": [
+     "N07BA03"
+    ],
+    "sections": [
+     "Medicines for nicotine use disorders"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P01A": [
+   {
+    "name": "diloxanide",
+    "atc": [
+     "P01AC01"
+    ],
+    "sections": [
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "metronidazole",
+    "atc": [
+     "P01AB01"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tinidazole",
+    "atc": [
+     "P01AB02"
+    ],
+    "sections": [
+     "Antiamoebic and antigiardiasis medicines"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "P01B": [
+   {
+    "name": "amodiaquine - sulfadoxine + pyrimethamine",
+    "atc": [
+     "P01BA06",
+     "P01BD51"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for chemoprevention"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artemether",
+    "atc": [
+     "P01BE02"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artemether + lumefantrine",
+    "atc": [
+     "P01BF01"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artesunate",
+    "atc": [
+     "P01BE03"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artesunate + amodiaquine",
+    "atc": [
+     "P01BF03"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artesunate + mefloquine",
+    "atc": [
+     "P01BF02"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artesunate + pyronaridine",
+    "atc": [
+     "P01BF06"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "artesunate - sulfadoxine + pyrimethamine",
+    "atc": [
+     "P01BF09"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "chloroquine",
+    "atc": [
+     "P01BA01"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for chemoprophylaxis in travellers",
+     "Antimalarial medicines > Medicines for curative treatment",
+     "Disease-modifying anti-rheumatic drugs (DMARDs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dihydroartemisinin + piperaquine",
+    "atc": [
+     "P01BF05"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hydroxychloroquine",
+    "atc": [
+     "P01BA02"
+    ],
+    "sections": [
+     "Disease-modifying anti-rheumatic drugs (DMARDs)"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mefloquine",
+    "atc": [
+     "P01BC02"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for chemoprophylaxis in travellers"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "primaquine",
+    "atc": [
+     "P01BA03"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pyrimethamine",
+    "atc": [
+     "P01BD01"
+    ],
+    "sections": [
+     "Antipneumocystosis and antitoxoplasmosis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "quinine",
+    "atc": [
+     "P01BC01"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for curative treatment"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sulfadoxine + pyrimethamine",
+    "atc": [
+     "P01BD51"
+    ],
+    "sections": [
+     "Antimalarial medicines > Medicines for chemoprevention"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P01C": [
+   {
+    "name": "benznidazole",
+    "atc": [
+     "P01CA02"
+    ],
+    "sections": [
+     "American trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "eflornithine",
+    "atc": [
+     "P01CX03"
+    ],
+    "sections": [
+     "Medicines for the treatment of 2nd stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fexinidazole",
+    "atc": [
+     "P01CA03"
+    ],
+    "sections": [
+     "Medicines for the treatment of 1st stage African trypanosomiasis",
+     "Medicines for the treatment of 2nd stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meglumine antimoniate",
+    "atc": [
+     "P01CB01"
+    ],
+    "sections": [
+     "Antileishmaniasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "melarsoprol",
+    "atc": [
+     "P01CD01"
+    ],
+    "sections": [
+     "Medicines for the treatment of 2nd stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "miltefosine",
+    "atc": [
+     "P01CX04"
+    ],
+    "sections": [
+     "Antileishmaniasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "nifurtimox",
+    "atc": [
+     "P01CC01"
+    ],
+    "sections": [
+     "American trypanosomiasis",
+     "Medicines for the treatment of 2nd stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pentamidine",
+    "atc": [
+     "P01CX01"
+    ],
+    "sections": [
+     "Antipneumocystosis and antitoxoplasmosis medicines",
+     "Medicines for the treatment of 1st stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium stibogluconate",
+    "atc": [
+     "P01CB02"
+    ],
+    "sections": [
+     "Antileishmaniasis medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "suramin sodium",
+    "atc": [
+     "P01CX02"
+    ],
+    "sections": [
+     "Medicines for the treatment of 1st stage African trypanosomiasis"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P02B": [
+   {
+    "name": "arpraziquantel",
+    "atc": [
+     "P02BA03"
+    ],
+    "sections": [
+     "Antischistosomals and other antitrematode medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "oxamniquine",
+    "atc": [
+     "P02BA02"
+    ],
+    "sections": [
+     "Antischistosomals and other antitrematode medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "praziquantel",
+    "atc": [
+     "P02BA01"
+    ],
+    "sections": [
+     "Antischistosomals and other antitrematode medicines",
+     "Cysticidal medicines",
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "triclabendazole",
+    "atc": [
+     "P02BX04"
+    ],
+    "sections": [
+     "Antischistosomals and other antitrematode medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P02C": [
+   {
+    "name": "albendazole",
+    "atc": [
+     "P02CA03"
+    ],
+    "sections": [
+     "Antifilarials",
+     "Cysticidal medicines",
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "diethylcarbamazine",
+    "atc": [
+     "P02CB02"
+    ],
+    "sections": [
+     "Antifilarials"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ivermectin",
+    "atc": [
+     "P02CF01"
+    ],
+    "sections": [
+     "Antifilarials",
+     "Intestinal anthelminthics",
+     "Medicines for ectoparasitic infections"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "levamisole",
+    "atc": [
+     "P02CE01"
+    ],
+    "sections": [
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mebendazole",
+    "atc": [
+     "P02CA01"
+    ],
+    "sections": [
+     "Cysticidal medicines",
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "moxidectin",
+    "atc": [
+     "P02CX03"
+    ],
+    "sections": [
+     "Antifilarials"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "pyrantel",
+    "atc": [
+     "P02CC01"
+    ],
+    "sections": [
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P02D": [
+   {
+    "name": "niclosamide",
+    "atc": [
+     "P02DA01"
+    ],
+    "sections": [
+     "Intestinal anthelminthics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "P03A": [
+   {
+    "name": "benzyl benzoate",
+    "atc": [
+     "P03AX01"
+    ],
+    "sections": [
+     "Dermatological medicines > Scabicides and pediculicides"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "permethrin",
+    "atc": [
+     "P03AC04"
+    ],
+    "sections": [
+     "Dermatological medicines > Scabicides and pediculicides"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "R01A": [
+   {
+    "name": "beclometasone",
+    "atc": [
+     "R01AD01"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "budesonide",
+    "atc": [
+     "R01AD05"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease",
+     "Ear, nose and throat medicines [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ciclesonide",
+    "atc": [
+     "R01AD13"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluticasone",
+    "atc": [
+     "R01AD08"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "mometasone",
+    "atc": [
+     "R01AD09"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "R01AD02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "xylometazoline",
+    "atc": [
+     "R01AA07"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "R03A": [
+   {
+    "name": "budesonide + formoterol",
+    "atc": [
+     "R03AK07"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "epinephrine",
+    "atc": [
+     "R03AA01"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiarrhythmic medicines",
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease",
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "salbutamol",
+    "atc": [
+     "R03AC02"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "terbutaline",
+    "atc": [
+     "R03AC03"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "R03B": [
+   {
+    "name": "aclidinium",
+    "atc": [
+     "R03BB05"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "beclometasone",
+    "atc": [
+     "R03BA01"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "budesonide",
+    "atc": [
+     "R03BA02"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease",
+     "Ear, nose and throat medicines [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ciclesonide",
+    "atc": [
+     "R03BA08"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "fluticasone",
+    "atc": [
+     "R03BA05"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "glycopyrronium",
+    "atc": [
+     "R03BB06"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "ipratropium bromide",
+    "atc": [
+     "R03BB01"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mometasone",
+    "atc": [
+     "R03BA07"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tiotropium bromide",
+    "atc": [
+     "R03BB04"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "umeclidinium",
+    "atc": [
+     "R03BB07"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "R03C": [
+   {
+    "name": "terbutaline",
+    "atc": [
+     "R03CC03"
+    ],
+    "sections": [
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "R05D": [
+   {
+    "name": "codeine",
+    "atc": [
+     "R05DA04"
+    ],
+    "sections": [
+     "Opioid analgesics"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "R06A": [
+   {
+    "name": "cetirizine",
+    "atc": [
+     "R06AE07"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "cyclizine",
+    "atc": [
+     "R06AE03"
+    ],
+    "sections": [
+     "Medicines for other common symptoms in palliative care"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fexofenadine",
+    "atc": [
+     "R06AX26"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "loratadine",
+    "atc": [
+     "R06AX13"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "R07A": [
+   {
+    "name": "beractant",
+    "atc": [
+     "R07AA02"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "elexacaftor + tezacaftor + ivacaftor",
+    "atc": [
+     "R07AX32"
+    ],
+    "sections": [
+     "Medicines for cystic fibrosis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ivacaftor",
+    "atc": [
+     "R07AX02"
+    ],
+    "sections": [
+     "Medicines for cystic fibrosis"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "porcatant alfa",
+    "atc": [
+     "R07AA02"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S01A": [
+   {
+    "name": "aciclovir",
+    "atc": [
+     "S01AD03"
+    ],
+    "sections": [
+     "Antiherpes medicines",
+     "Medicines for viral central nervous system infections",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "amikacin",
+    "atc": [
+     "S01AA21"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Antituberculosis medicines",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "azithromycin",
+    "atc": [
+     "S01AA26"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "chlortetracycline",
+    "atc": [
+     "S01AA02"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "erythromycin",
+    "atc": [
+     "S01AA17"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "kanamycin",
+    "atc": [
+     "S01AA24"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "natamycin",
+    "atc": [
+     "S01AA10"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "netilmicin",
+    "atc": [
+     "S01AA23"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "ofloxacin",
+    "atc": [
+     "S01AE01"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "oxytetracycline",
+    "atc": [
+     "S01AA04"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tetracycline",
+    "atc": [
+     "S01AA09"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "tobramycin",
+    "atc": [
+     "S01AA12"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S01B": [
+   {
+    "name": "indometacin",
+    "atc": [
+     "S01BC01"
+    ],
+    "sections": [
+     "Medicines administered to the neonate [c]"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "prednisolone",
+    "atc": [
+     "S01BA04"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S01C": [
+   {
+    "name": "prednisolone",
+    "atc": [
+     "S01CB02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S01E": [
+   {
+    "name": "acetazolamide",
+    "atc": [
+     "S01EC01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "carbachol",
+    "atc": [
+     "S01EB02"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "epinephrine",
+    "atc": [
+     "S01EA01"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiarrhythmic medicines",
+     "Antiasthmatic and medicines for chronic obstructive pulmonary disease",
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "latanoprost",
+    "atc": [
+     "S01EE01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "pilocarpine",
+    "atc": [
+     "S01EB01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "timolol",
+    "atc": [
+     "S01ED01"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Miotics and antiglaucoma medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S01F": [
+   {
+    "name": "atropine",
+    "atc": [
+     "S01FA01"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Diagnostic agents > Ophthalmic medicines",
+     "Ophthalmological preparations > Mydriatics",
+     "Preoperative medication and sedation for short-term procedures"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "cyclopentolate",
+    "atc": [
+     "S01FA04"
+    ],
+    "sections": [
+     "Diagnostic agents > Ophthalmic medicines",
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "homatropine",
+    "atc": [
+     "S01FA05"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Mydriatics"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "tropicamide",
+    "atc": [
+     "S01FA06"
+    ],
+    "sections": [
+     "Diagnostic agents > Ophthalmic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S01G": [
+   {
+    "name": "cetirizine",
+    "atc": [
+     "S01GX12"
+    ],
+    "sections": [
+     "Antiallergics and medicines used in anaphylaxis"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S01H": [
+   {
+    "name": "tetracaine",
+    "atc": [
+     "S01HA03"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Local anaesthetics"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S01J": [
+   {
+    "name": "fluorescein",
+    "atc": [
+     "S01JA01"
+    ],
+    "sections": [
+     "Diagnostic agents > Ophthalmic medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S01L": [
+   {
+    "name": "bevacizumab",
+    "atc": [
+     "S01LA08"
+    ],
+    "sections": [
+     "Ophthalmological preparations > Anti-vascular endothelial growth factor (VEGF) preparations"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "S02A": [
+   {
+    "name": "acetic acid",
+    "atc": [
+     "S02AA10"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ciprofloxacin",
+    "atc": [
+     "S02AA15"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]",
+     "Watch group antibiotics"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "gentamicin",
+    "atc": [
+     "S02AA14"
+    ],
+    "sections": [
+     "Access group antibiotics",
+     "Medicines for bacterial central nervous system infections",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "ofloxacin",
+    "atc": [
+     "S02AA16"
+    ],
+    "sections": [
+     "Ear, nose and throat medicines [c]",
+     "Ophthalmological preparations > Anti-infective agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S02B": [
+   {
+    "name": "prednisolone",
+    "atc": [
+     "S02BA03"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "S03B": [
+   {
+    "name": "prednisolone",
+    "atc": [
+     "S03BA02"
+    ],
+    "sections": [
+     "Adrenal hormones and synthetic substitutes",
+     "Anti-inflammatory medicines",
+     "Antiallergics and medicines used in anaphylaxis",
+     "Antiseizure medicines",
+     "Hormones and antihormones",
+     "Medicines for cluster headache",
+     "Ophthalmological preparations > Anti-inflammatory agents"
+    ],
+    "atc_source": "atc_index"
+   }
+  ],
+  "V03A": [
+   {
+    "name": "acetylcysteine",
+    "atc": [
+     "V03AB23"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "calcium folinate (leucovorin calcium)",
+    "atc": [
+     "V03AF03"
+    ],
+    "sections": [
+     "Cytotoxic medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "deferasirox",
+    "atc": [
+     "V03AC03"
+    ],
+    "sections": [
+     "Medicines for haemoglobinopathies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "deferiprone",
+    "atc": [
+     "V03AC02"
+    ],
+    "sections": [
+     "Medicines for haemoglobinopathies"
+    ],
+    "atc_source": "atc_index"
+   },
+   {
+    "name": "deferoxamine",
+    "atc": [
+     "V03AC01"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Medicines for haemoglobinopathies"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "diazoxide",
+    "atc": [
+     "V03AH01"
+    ],
+    "sections": [
+     "Medicines for hypoglycaemia"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "dimercaprol",
+    "atc": [
+     "V03AB09"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "fomepizole",
+    "atc": [
+     "V03AB34"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "mesna",
+    "atc": [
+     "V03AF01"
+    ],
+    "sections": [
+     "Supportive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "methylthioninium chloride",
+    "atc": [
+     "V03AB17"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "naloxone",
+    "atc": [
+     "V03AB15"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "oxygen",
+    "atc": [
+     "V03AN01"
+    ],
+    "sections": [
+     "General anaesthetics and oxygen > Inhalational medicines",
+     "Medical gases"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "potassium ferric hexacyanoferrate (Prussian blue)",
+    "atc": [
+     "V03AB31"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "potassium iodide",
+    "atc": [
+     "V03AB21"
+    ],
+    "sections": [
+     "Antifungal medicines",
+     "Thyroid hormones and antithyroid medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "protamine sulfate",
+    "atc": [
+     "V03AB14"
+    ],
+    "sections": [
+     "Medicines affecting coagulation"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "rasburicase",
+    "atc": [
+     "V03AF07"
+    ],
+    "sections": [
+     "Supportive medicines"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium calcium edetate",
+    "atc": [
+     "V03AB03"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium nitrite",
+    "atc": [
+     "V03AB08"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "sodium thiosulfate",
+    "atc": [
+     "V03AB06"
+    ],
+    "sections": [
+     "Antidotes and other substances used in poisonings > Specific",
+     "Dermatological medicines > Antifungal medicines"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "V04C": [
+   {
+    "name": "tuberculin, purified protein derivative",
+    "atc": [
+     "V04CF01"
+    ],
+    "sections": [
+     "Immunologicals > Diagnostic agents"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "V07A": [
+   {
+    "name": "chlorine base compound",
+    "atc": [
+     "V07AV"
+    ],
+    "sections": [
+     "Disinfectants"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "glutaral",
+    "atc": [
+     "V07AV"
+    ],
+    "sections": [
+     "Disinfectants"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "hypochlorous acid",
+    "atc": [
+     "V07AV"
+    ],
+    "sections": [
+     "Disinfectants"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "V08A": [
+   {
+    "name": "amidotrizoate",
+    "atc": [
+     "V08AA01"
+    ],
+    "sections": [
+     "Diagnostic agents > Radiocontrast media"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "iohexol",
+    "atc": [
+     "V08AB02"
+    ],
+    "sections": [
+     "Diagnostic agents > Radiocontrast media"
+    ],
+    "atc_source": "eml"
+   },
+   {
+    "name": "meglumine iotroxate",
+    "atc": [
+     "V08AC02"
+    ],
+    "sections": [
+     "Diagnostic agents > Radiocontrast media"
+    ],
+    "atc_source": "eml"
+   }
+  ],
+  "V08B": [
+   {
+    "name": "barium sulfate",
+    "atc": [
+     "V08BA01"
+    ],
+    "sections": [
+     "Diagnostic agents > Radiocontrast media"
+    ],
+    "atc_source": "eml"
+   }
+  ]
+ }
+}

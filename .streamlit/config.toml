@@ -1,0 +1,42 @@
+# Rxplain theme "Prescription ink": cool grey neutrals, one deep blue-violet accent (like prescription-pen ink).
+# Amber is kept for interaction warnings and green for "given in reality" (code/ui.css, INK in code/app.py).
+# The app's day/night switch stores the viewer's choice in the browser; a first visit opens at night.
+[theme]
+font = "sans-serif"
+baseRadius = "0.5rem"
+buttonRadius = "0.5rem"
+baseFontSize = 15
+showWidgetBorder = true
+showSidebarBorder = true
+
+[theme.light]
+primaryColor = "#3E3FC2"
+backgroundColor = "#F7F8FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#161A22"
+borderColor = "#DADEE6"
+linkColor = "#3E3FC2"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F7F8FA"
+borderColor = "#E3E6EC"
+
+[theme.dark]
+primaryColor = "#6466E9"
+backgroundColor = "#0F131A"
+secondaryBackgroundColor = "#161B24"
+textColor = "#E8EBF0"
+borderColor = "#2A3240"
+linkColor = "#9A9CFF"
+
+[theme.dark.sidebar]
+backgroundColor = "#0C1016"
+secondaryBackgroundColor = "#161B24"
+borderColor = "#262D3A"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
