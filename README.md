@@ -23,3 +23,7 @@ computer to use either.
 
 MIMIC-IV demo citation: Johnson A, Bulgarelli L, Pollard T, Horng S, Celi LA, Mark R. MIMIC-IV Clinical Database Demo
 (version 2.2). PhysioNet. https://physionet.org/content/mimic-iv-demo/2.2/
+
+## Hosting on Streamlit Community Cloud
+
+Main file: `streamlit_app.py`. Python 3.12. The app opens behind a password: set `APP_PASSWORD` in the app secrets (without it the app stays closed).
